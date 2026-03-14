@@ -1,0 +1,9 @@
+# Node.js modules
+node_modules/
+*.log
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
